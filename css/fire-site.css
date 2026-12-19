@@ -1583,6 +1583,16 @@ address {
   text-transform: uppercase;
 }
 
+.footer-bottom a {
+  color: rgba(255, 253, 248, 0.8);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.footer-bottom a:hover {
+  color: var(--white);
+}
+
 .mobile-action-bar {
   display: none;
 }
