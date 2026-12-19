@@ -255,6 +255,7 @@
         }).catch(function () {});
       }
 
+      if (window.trackLead) window.trackLead("enquiry_message_prepared");
       window.location.href = "mailto:jkengineeringsales@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(messageBody);
     });
   });
